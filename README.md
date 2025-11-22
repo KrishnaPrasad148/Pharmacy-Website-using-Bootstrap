@@ -3,7 +3,7 @@
 ---
 
 ## AIM:
-To design and develop a **Pharmacy Website** using **HTML and Bootstrap**, showcasing product information, contact details, and a clean responsive layout suitable for modern web applications.
+To design and develop a **Pharmacy Website** using **HTML and Bootstrap**, showcasing product information, contact details, and a clean responsive layout.
 
 
 
@@ -122,6 +122,8 @@ Register No. : 212223230108
 <footer class="bg-dark text-white text-center p-3">
   © 2025 HealthyLife Pharmacy
 </footer>
+</body>
+</html>
 ```
 ### **styles.css :** 
 ```css
@@ -140,6 +142,5 @@ body {
 <img width="1919" height="925" alt="Screenshot 2025-11-22 204105" src="https://github.com/user-attachments/assets/c0d754d0-7881-4431-8d2f-99e904e9149a" />
 
 ## RESULT:
-The Pharmacy Website using Bootstrap was successfully created, tested, and deployed, fulfilling all design requirements.
-</body>
-</html>
+Thus, the Pharmacy Website using Bootstrap was successfully created and tested.
+
